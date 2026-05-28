@@ -1,0 +1,20 @@
+                CREPA CAFE                
+              Kitchen Ticket              
+==========================================
+Order #13                 2026-05-19 19:15
+Source:                              PHONE
+Type:                             DELIVERY
+Addr : Tsimiski 45, Thessaloniki, 3rd floor
+Phone: 6944123456
+------------------------------------------
+1 x Nutella & Lotus               4.80 EUR
+1 x Chicken Special               5.20 EUR
+   * no onions
+2 x Coca-Cola                     4.40 EUR
+------------------------------------------
+TOTAL                            14.40 EUR
+------------------------------------------
+Notes:
+Please ring intercom Papadopoulos
+==========================================
+                Thank you!                

@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crepa-pos"
+version = "0.1.0"
+description = "Open-source point-of-sale application for crepe cafes, with ESC/POS thermal printer support."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "GPL-3.0-or-later" }
+authors = [{ name = "Crepa POS Contributors" }]
+keywords = ["pos", "point-of-sale", "crepe", "cafe", "escpos", "thermal-printer", "open-source"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: X11 Applications :: Qt",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business :: Financial :: Point-Of-Sale",
+]
+dependencies = [
+    "PyQt6>=6.5",
+    "python-escpos>=3.0",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7.4"]
+
+[project.scripts]
+crepa-pos = "crepa_pos.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/vdamoulas/Pda-pos"
+Repository = "https://github.com/vdamoulas/Pda-pos"
+Issues = "https://github.com/vdamoulas/Pda-pos/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"crepa_pos" = ["../../data/seed_menu.json"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

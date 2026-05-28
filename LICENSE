@@ -1,0 +1,35 @@
+Crepa POS
+Copyright (C) 2026 Crepa POS Contributors
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License
+along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+================================================================================
+
+IMPORTANT - Replace this notice with the full GPL v3 text before publishing.
+
+The full text of the GNU General Public License version 3 must accompany
+this notice. Obtain it via one of the following methods:
+
+  1. From the canonical source:
+       curl -o LICENSE https://www.gnu.org/licenses/gpl-3.0.txt
+     (Then re-prepend the copyright header above.)
+
+  2. When creating the repository on GitHub, choose
+     "GNU General Public License v3.0" from the "Add a license" dropdown.
+     GitHub will insert the full license text automatically.
+
+  3. From the SPDX repository:
+       https://spdx.org/licenses/GPL-3.0-or-later.html
+
+The SPDX identifier for this project is: GPL-3.0-or-later

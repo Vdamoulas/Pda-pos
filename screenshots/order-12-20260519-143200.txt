@@ -1,0 +1,14 @@
+                CREPA CAFE                
+              Kitchen Ticket              
+==========================================
+Order #12                 2026-05-19 14:32
+Source:                            SERVICE
+Type:                     DINE-IN  Table 4
+------------------------------------------
+2 x Nutella & Banana              8.40 EUR
+2 x Cappuccino                    5.00 EUR
+1 x Still Water                   0.80 EUR
+------------------------------------------
+TOTAL                            14.20 EUR
+==========================================
+                Thank you!                

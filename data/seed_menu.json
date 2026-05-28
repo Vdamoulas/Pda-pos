@@ -1,0 +1,57 @@
+{
+  "categories": [
+    {
+      "name": "Sweet Crepes",
+      "items": [
+        {"name": "Nutella",            "price": 3.50, "description": "Hazelnut cocoa spread"},
+        {"name": "Nutella & Banana",   "price": 4.20, "description": "With fresh banana slices"},
+        {"name": "Nutella & Lotus",    "price": 4.80, "description": "Lotus Biscoff topping"},
+        {"name": "Nutella & Oreo",     "price": 4.80, "description": "Crushed Oreo cookies"},
+        {"name": "Praline & Almond",   "price": 4.50, "description": "Almond praline"},
+        {"name": "White Chocolate",    "price": 4.20, "description": "Melted white chocolate"},
+        {"name": "Strawberry & Cream", "price": 4.50, "description": "Fresh strawberry and whipped cream"},
+        {"name": "Honey & Walnut",     "price": 4.00, "description": "Traditional honey and walnuts"}
+      ]
+    },
+    {
+      "name": "Savory Crepes",
+      "items": [
+        {"name": "Cheese",          "price": 3.80, "description": "Gouda cheese"},
+        {"name": "Ham & Cheese",    "price": 4.50, "description": "Smoked ham and gouda"},
+        {"name": "Chicken Special", "price": 5.20, "description": "Grilled chicken, cheese, tomato"},
+        {"name": "Bacon Deluxe",    "price": 5.20, "description": "Bacon, cheese, mushrooms"},
+        {"name": "Vegetarian",      "price": 4.80, "description": "Mushrooms, peppers, cheese"},
+        {"name": "Pizza Style",     "price": 4.80, "description": "Tomato sauce, mozzarella, oregano"}
+      ]
+    },
+    {
+      "name": "Hot Drinks",
+      "items": [
+        {"name": "Espresso",          "price": 1.80, "description": "Single shot"},
+        {"name": "Double Espresso",   "price": 2.20, "description": "Double shot"},
+        {"name": "Cappuccino",        "price": 2.50, "description": ""},
+        {"name": "Hot Chocolate",     "price": 3.00, "description": "With whipped cream"},
+        {"name": "Tea",               "price": 2.00, "description": "Black or green"}
+      ]
+    },
+    {
+      "name": "Cold Drinks",
+      "items": [
+        {"name": "Freddo Espresso",   "price": 2.50, "description": "Iced espresso"},
+        {"name": "Freddo Cappuccino", "price": 2.80, "description": "Iced cappuccino"},
+        {"name": "Frappe",            "price": 2.50, "description": "Greek frappe"},
+        {"name": "Coca-Cola",         "price": 2.20, "description": "330 ml"},
+        {"name": "Sprite",            "price": 2.20, "description": "330 ml"},
+        {"name": "Still Water",       "price": 0.80, "description": "500 ml"}
+      ]
+    },
+    {
+      "name": "Extras",
+      "items": [
+        {"name": "Vanilla Ice Cream", "price": 1.20, "description": "One scoop"},
+        {"name": "Whipped Cream",     "price": 0.50, "description": ""},
+        {"name": "Extra Topping",     "price": 0.80, "description": "Any sauce or topping"}
+      ]
+    }
+  ]
+}
